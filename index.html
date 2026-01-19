@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Musical Fortnite</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      color: #00ffcc;
+    }
+
+    p {
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav button {
+      margin: 8px;
+      padding: 12px 18px;
+      font-size: 15px;
+      border: none;
+      border-radius: 6px;
+      background: #00ffcc;
+      color: #000;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 30px 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      font-size: 13px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🎵 Musical Fortnite</h1>
+    <p>Learn music the easy and fun way</p>
+
+    <nav>
+      <button onclick="showSection('home')">Home</button>
+      <button onclick="showSection('theory')">Music Theory</button>
+      <button onclick="showSection('practice')">Practice</button>
+      <button onclick="showSection('about')">About</button>
+    </nav>
+  </header>
+
+  <section id="home" class="content">
+    <div class="card">
+      <h2>Welcome 👋</h2>
+      <p>This app helps you understand music step by step, even if you are a beginner.</p>
+    </div>
+  </section>
+
+  <section id="theory" class="content" style="display:none;">
+    <div class="card">
+      <h2>🎼 Music Theory</h2>
+      <p>• Notes and staff</p>
+      <p>• Scales</p>
+      <p>• Chords</p>
+      <p>• Rhythm</p>
+    </div>
+  </section>
+
+  <section id="practice" class="content" style="display:none;">
+    <div class="card">
+      <h2>🎹 Practice Tips</h2>
+      <p>Practice daily</p>
+      <p>Start slow</p>
+      <p>Use a metronome</p>
+    </div>
+  </section>
+
+  <section id="about" class="content" style="display:none;">
+    <div class="card">
+      <h2>ℹ️ About</h2>
+      <p>Musical Fortnite is a beginner-friendly music learning app.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Musical Fortnite | Built with ❤️
+  </footer>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.content');
+      sections.forEach(section => section.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
